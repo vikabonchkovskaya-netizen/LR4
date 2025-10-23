@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libtask_lib.a CMakeFiles/task_lib.dir/src/task.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libtask_lib.a

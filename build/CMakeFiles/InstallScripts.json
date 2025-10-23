@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Vika/Documents/553501/\u041e\u0410\u0438\u041f/LR4/build/cmake_install.cmake",
+		"C:/Users/Vika/Documents/553501/\u041e\u0410\u0438\u041f/LR4/build/external/googletest/cmake_install.cmake",
+		"C:/Users/Vika/Documents/553501/\u041e\u0410\u0438\u041f/LR4/build/external/googletest/googlemock/cmake_install.cmake",
+		"C:/Users/Vika/Documents/553501/\u041e\u0410\u0438\u041f/LR4/build/external/googletest/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
