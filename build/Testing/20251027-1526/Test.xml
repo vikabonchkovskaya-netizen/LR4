@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20251027-1526-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.2.0-rc1"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Windows"
+	Hostname="Vika-NB"
+	OSRelease="10.0.26200"
+	OSVersion="Windows 10"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="15"
+	ModelID="8"
+	ModelName="AMD Ryzen 7 3750H with Radeon Vega Mobile Gfx"
+	ProcessorCacheSize="96"
+	NumberOfLogicalCPU="8"
+	NumberOfPhysicalCPU="4"
+	TotalVirtualMemory="32513"
+	TotalPhysicalMemory="30593"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2300"
+	>
+	<Testing>
+		<StartDateTime>Oct 27 20:27 RTZ 2 ([NON-UTF-8-BYTE-0xE7][NON-UTF-8-BYTE-0xE8][NON-UTF-8-BYTE-0xEC][NON-UTF-8-BYTE-0xE0])</StartDateTime>
+		<StartTestTime>1761586061</StartTestTime>
+		<TestList>
+			<Test>./DiagonalTest.MainDiagonalSum</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>DiagonalTest.MainDiagonalSum</Name>
+			<Path>.</Path>
+			<FullName>./DiagonalTest.MainDiagonalSum</FullName>
+			<FullCommandLine>C:\Users\Vika\Documents\553501\OAiP\LR4\build\test_task2.exe "--gtest_filter=DiagonalTest.MainDiagonalSum" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0148224</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>C:\Users\Vika\Documents\553501\OAiP\LR4\build\test_task2.exe "--gtest_filter=DiagonalTest.MainDiagonalSum" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNkE1rwkAQhu/7K+ZoDglKm4vgQZrioa1KUnvJBlmTMSzdD9mP9u83m1iJhaJzmo+Hmfed3CvFVQuScTWJ4Gi0hKc53Vk0ln7wT0YzXXuJylmapg/pdEY3S76lr/kjPXguGrpv8GRpq3Ur0KF1sTX1qKR9GbJ9uJHUNVlrh3NY9Qi8dxM4cuHQwAIyzlqtmAjd5K3jfxuFl6RcXKKC/Cx8Bq7fEISfc+u5w4SU8SUqWAl9YGKYo/riRqtgCiy62J/+wOOdY0WkhHy3hj6qG1oHCjYvN0iYTEHa6D4BAwxOOyYicp9Dh8zEjf5W1//7729gmEqu73RetsuieM6C64FNyA/yILjt====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Oct 27 20:27 RTZ 2 ([NON-UTF-8-BYTE-0xE7][NON-UTF-8-BYTE-0xE8][NON-UTF-8-BYTE-0xEC][NON-UTF-8-BYTE-0xE0])</EndDateTime>
+		<EndTestTime>1761586061</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

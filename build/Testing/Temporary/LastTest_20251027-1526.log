@@ -1,0 +1,30 @@
+Start testing: Oct 27 20:27 RTZ 2 (çèìà)
+----------------------------------------------------------
+6/13 Testing: DiagonalTest.MainDiagonalSum
+6/13 Test: DiagonalTest.MainDiagonalSum
+Command: "C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task2.exe" "--gtest_filter=DiagonalTest.MainDiagonalSum" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vika/Documents/553501/OAiP/LR4/build
+"DiagonalTest.MainDiagonalSum" start time: Oct 27 20:27 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Vika\Documents\553501\OAiP\LR4\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = DiagonalTest.MainDiagonalSum
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiagonalTest
+[ RUN      ] DiagonalTest.MainDiagonalSum
+[       OK ] DiagonalTest.MainDiagonalSum (0 ms)
+[----------] 1 test from DiagonalTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiagonalTest.MainDiagonalSum" end time: Oct 27 20:27 RTZ 2 (çèìà)
+"DiagonalTest.MainDiagonalSum" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 27 20:27 RTZ 2 (çèìà)

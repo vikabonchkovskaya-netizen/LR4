@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task2[1]_tests.cmake")
+  include("C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task2[1]_tests.cmake")
+else()
+  add_test(test_task2_NOT_BUILT test_task2_NOT_BUILT)
+endif()

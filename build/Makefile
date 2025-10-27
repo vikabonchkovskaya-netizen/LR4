@@ -56,10 +56,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Vika\Documents\553501\ОАиП\LR4
+CMAKE_SOURCE_DIR = C:\Users\Vika\Documents\553501\OAiP\LR4
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Vika\Documents\553501\ОАиП\LR4\build
+CMAKE_BINARY_DIR = C:\Users\Vika\Documents\553501\OAiP\LR4\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -96,7 +96,7 @@ rebuild_cache/fast: rebuild_cache
 
 # Special rule for the target list_install_components
 list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"gmock\" \"gtest\""
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\""
 .PHONY : list_install_components
 
 # Special rule for the target list_install_components
@@ -141,9 +141,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Vika\Documents\553501\ОАиП\LR4\build\CMakeFiles C:\Users\Vika\Documents\553501\ОАиП\LR4\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Vika\Documents\553501\OAiP\LR4\build\CMakeFiles C:\Users\Vika\Documents\553501\OAiP\LR4\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Vika\Documents\553501\ОАиП\LR4\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Vika\Documents\553501\OAiP\LR4\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -171,43 +171,108 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named task_lib
+# Target rules for targets named task_1
 
 # Build rule for target.
-task_lib: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 task_lib
-.PHONY : task_lib
+task_1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 task_1
+.PHONY : task_1
 
 # fast build rule for target.
-task_lib/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_lib.dir\build.make CMakeFiles/task_lib.dir/build
-.PHONY : task_lib/fast
+task_1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/build
+.PHONY : task_1/fast
 
 #=============================================================================
-# Target rules for targets named main_exe
+# Target rules for targets named task_2
 
 # Build rule for target.
-main_exe: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 main_exe
-.PHONY : main_exe
+task_2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 task_2
+.PHONY : task_2
 
 # fast build rule for target.
-main_exe/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\main_exe.dir\build.make CMakeFiles/main_exe.dir/build
-.PHONY : main_exe/fast
+task_2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/build
+.PHONY : task_2/fast
 
 #=============================================================================
-# Target rules for targets named run_tests
+# Target rules for targets named task_3
 
 # Build rule for target.
-run_tests: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 run_tests
-.PHONY : run_tests
+task_3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 task_3
+.PHONY : task_3
 
 # fast build rule for target.
-run_tests/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\run_tests.dir\build.make CMakeFiles/run_tests.dir/build
-.PHONY : run_tests/fast
+task_3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/build
+.PHONY : task_3/fast
+
+#=============================================================================
+# Target rules for targets named task_4
+
+# Build rule for target.
+task_4: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 task_4
+.PHONY : task_4
+
+# fast build rule for target.
+task_4/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/build
+.PHONY : task_4/fast
+
+#=============================================================================
+# Target rules for targets named test_task1
+
+# Build rule for target.
+test_task1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_task1
+.PHONY : test_task1
+
+# fast build rule for target.
+test_task1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/build
+.PHONY : test_task1/fast
+
+#=============================================================================
+# Target rules for targets named test_task2
+
+# Build rule for target.
+test_task2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_task2
+.PHONY : test_task2
+
+# fast build rule for target.
+test_task2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/build
+.PHONY : test_task2/fast
+
+#=============================================================================
+# Target rules for targets named test_task3
+
+# Build rule for target.
+test_task3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_task3
+.PHONY : test_task3
+
+# fast build rule for target.
+test_task3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/build
+.PHONY : test_task3/fast
+
+#=============================================================================
+# Target rules for targets named test_task4
+
+# Build rule for target.
+test_task4: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_task4
+.PHONY : test_task4
+
+# fast build rule for target.
+test_task4/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/build
+.PHONY : test_task4/fast
 
 #=============================================================================
 # Target rules for targets named gmock
@@ -219,7 +284,7 @@ gmock: cmake_check_build_system
 
 # fast build rule for target.
 gmock/fast:
-	$(MAKE) $(MAKESILENT) -f external\googletest\googlemock\CMakeFiles\gmock.dir\build.make external/googletest/googlemock/CMakeFiles/gmock.dir/build
+	$(MAKE) $(MAKESILENT) -f _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build
 .PHONY : gmock/fast
 
 #=============================================================================
@@ -232,7 +297,7 @@ gmock_main: cmake_check_build_system
 
 # fast build rule for target.
 gmock_main/fast:
-	$(MAKE) $(MAKESILENT) -f external\googletest\googlemock\CMakeFiles\gmock_main.dir\build.make external/googletest/googlemock/CMakeFiles/gmock_main.dir/build
+	$(MAKE) $(MAKESILENT) -f _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build
 .PHONY : gmock_main/fast
 
 #=============================================================================
@@ -245,7 +310,7 @@ gtest: cmake_check_build_system
 
 # fast build rule for target.
 gtest/fast:
-	$(MAKE) $(MAKESILENT) -f external\googletest\googletest\CMakeFiles\gtest.dir\build.make external/googletest/googletest/CMakeFiles/gtest.dir/build
+	$(MAKE) $(MAKESILENT) -f _deps\googletest-build\googletest\CMakeFiles\gtest.dir\build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
 .PHONY : gtest/fast
 
 #=============================================================================
@@ -258,80 +323,404 @@ gtest_main: cmake_check_build_system
 
 # fast build rule for target.
 gtest_main/fast:
-	$(MAKE) $(MAKESILENT) -f external\googletest\googletest\CMakeFiles\gtest_main.dir\build.make external/googletest/googletest/CMakeFiles/gtest_main.dir/build
+	$(MAKE) $(MAKESILENT) -f _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
-src/main.obj: src/main.cpp.obj
-.PHONY : src/main.obj
+src/func_1.obj: src/func_1.cpp.obj
+.PHONY : src/func_1.obj
 
 # target to build an object file
-src/main.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\main_exe.dir\build.make CMakeFiles/main_exe.dir/src/main.cpp.obj
-.PHONY : src/main.cpp.obj
+src/func_1.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/func_1.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/src/func_1.cpp.obj
+.PHONY : src/func_1.cpp.obj
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/func_1.i: src/func_1.cpp.i
+.PHONY : src/func_1.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\main_exe.dir\build.make CMakeFiles/main_exe.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/func_1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/func_1.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/src/func_1.cpp.i
+.PHONY : src/func_1.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/func_1.s: src/func_1.cpp.s
+.PHONY : src/func_1.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\main_exe.dir\build.make CMakeFiles/main_exe.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/func_1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/func_1.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/src/func_1.cpp.s
+.PHONY : src/func_1.cpp.s
 
-src/task.obj: src/task.cpp.obj
-.PHONY : src/task.obj
+src/func_2.obj: src/func_2.cpp.obj
+.PHONY : src/func_2.obj
 
 # target to build an object file
-src/task.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_lib.dir\build.make CMakeFiles/task_lib.dir/src/task.cpp.obj
-.PHONY : src/task.cpp.obj
+src/func_2.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/func_2.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/src/func_2.cpp.obj
+.PHONY : src/func_2.cpp.obj
 
-src/task.i: src/task.cpp.i
-.PHONY : src/task.i
+src/func_2.i: src/func_2.cpp.i
+.PHONY : src/func_2.i
 
 # target to preprocess a source file
-src/task.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_lib.dir\build.make CMakeFiles/task_lib.dir/src/task.cpp.i
-.PHONY : src/task.cpp.i
+src/func_2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/func_2.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/src/func_2.cpp.i
+.PHONY : src/func_2.cpp.i
 
-src/task.s: src/task.cpp.s
-.PHONY : src/task.s
+src/func_2.s: src/func_2.cpp.s
+.PHONY : src/func_2.s
 
 # target to generate assembly for a file
-src/task.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_lib.dir\build.make CMakeFiles/task_lib.dir/src/task.cpp.s
-.PHONY : src/task.cpp.s
+src/func_2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/func_2.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/src/func_2.cpp.s
+.PHONY : src/func_2.cpp.s
 
-tests/test_task.obj: tests/test_task.cpp.obj
-.PHONY : tests/test_task.obj
+src/func_3.obj: src/func_3.cpp.obj
+.PHONY : src/func_3.obj
 
 # target to build an object file
-tests/test_task.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\run_tests.dir\build.make CMakeFiles/run_tests.dir/tests/test_task.cpp.obj
-.PHONY : tests/test_task.cpp.obj
+src/func_3.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/func_3.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/src/func_3.cpp.obj
+.PHONY : src/func_3.cpp.obj
 
-tests/test_task.i: tests/test_task.cpp.i
-.PHONY : tests/test_task.i
+src/func_3.i: src/func_3.cpp.i
+.PHONY : src/func_3.i
 
 # target to preprocess a source file
-tests/test_task.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\run_tests.dir\build.make CMakeFiles/run_tests.dir/tests/test_task.cpp.i
-.PHONY : tests/test_task.cpp.i
+src/func_3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/func_3.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/src/func_3.cpp.i
+.PHONY : src/func_3.cpp.i
 
-tests/test_task.s: tests/test_task.cpp.s
-.PHONY : tests/test_task.s
+src/func_3.s: src/func_3.cpp.s
+.PHONY : src/func_3.s
 
 # target to generate assembly for a file
-tests/test_task.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\run_tests.dir\build.make CMakeFiles/run_tests.dir/tests/test_task.cpp.s
-.PHONY : tests/test_task.cpp.s
+src/func_3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/func_3.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/src/func_3.cpp.s
+.PHONY : src/func_3.cpp.s
+
+src/func_4.obj: src/func_4.c.obj
+.PHONY : src/func_4.obj
+
+# target to build an object file
+src/func_4.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/func_4.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/src/func_4.c.obj
+.PHONY : src/func_4.c.obj
+
+src/func_4.i: src/func_4.c.i
+.PHONY : src/func_4.i
+
+# target to preprocess a source file
+src/func_4.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/func_4.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/src/func_4.c.i
+.PHONY : src/func_4.c.i
+
+src/func_4.s: src/func_4.c.s
+.PHONY : src/func_4.s
+
+# target to generate assembly for a file
+src/func_4.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/func_4.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/src/func_4.c.s
+.PHONY : src/func_4.c.s
+
+src/main1.obj: src/main1.cpp.obj
+.PHONY : src/main1.obj
+
+# target to build an object file
+src/main1.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/main1.cpp.obj
+.PHONY : src/main1.cpp.obj
+
+src/main1.i: src/main1.cpp.i
+.PHONY : src/main1.i
+
+# target to preprocess a source file
+src/main1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/main1.cpp.i
+.PHONY : src/main1.cpp.i
+
+src/main1.s: src/main1.cpp.s
+.PHONY : src/main1.s
+
+# target to generate assembly for a file
+src/main1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/main1.cpp.s
+.PHONY : src/main1.cpp.s
+
+src/main2.obj: src/main2.cpp.obj
+.PHONY : src/main2.obj
+
+# target to build an object file
+src/main2.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/main2.cpp.obj
+.PHONY : src/main2.cpp.obj
+
+src/main2.i: src/main2.cpp.i
+.PHONY : src/main2.i
+
+# target to preprocess a source file
+src/main2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/main2.cpp.i
+.PHONY : src/main2.cpp.i
+
+src/main2.s: src/main2.cpp.s
+.PHONY : src/main2.s
+
+# target to generate assembly for a file
+src/main2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/main2.cpp.s
+.PHONY : src/main2.cpp.s
+
+src/main3.obj: src/main3.cpp.obj
+.PHONY : src/main3.obj
+
+# target to build an object file
+src/main3.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/main3.cpp.obj
+.PHONY : src/main3.cpp.obj
+
+src/main3.i: src/main3.cpp.i
+.PHONY : src/main3.i
+
+# target to preprocess a source file
+src/main3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/main3.cpp.i
+.PHONY : src/main3.cpp.i
+
+src/main3.s: src/main3.cpp.s
+.PHONY : src/main3.s
+
+# target to generate assembly for a file
+src/main3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/main3.cpp.s
+.PHONY : src/main3.cpp.s
+
+src/main4.obj: src/main4.c.obj
+.PHONY : src/main4.obj
+
+# target to build an object file
+src/main4.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/main4.c.obj
+.PHONY : src/main4.c.obj
+
+src/main4.i: src/main4.c.i
+.PHONY : src/main4.i
+
+# target to preprocess a source file
+src/main4.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/main4.c.i
+.PHONY : src/main4.c.i
+
+src/main4.s: src/main4.c.s
+.PHONY : src/main4.s
+
+# target to generate assembly for a file
+src/main4.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/main4.c.s
+.PHONY : src/main4.c.s
+
+src/task_1.obj: src/task_1.cpp.obj
+.PHONY : src/task_1.obj
+
+# target to build an object file
+src/task_1.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/task_1.cpp.obj
+.PHONY : src/task_1.cpp.obj
+
+src/task_1.i: src/task_1.cpp.i
+.PHONY : src/task_1.i
+
+# target to preprocess a source file
+src/task_1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/task_1.cpp.i
+.PHONY : src/task_1.cpp.i
+
+src/task_1.s: src/task_1.cpp.s
+.PHONY : src/task_1.s
+
+# target to generate assembly for a file
+src/task_1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_1.dir\build.make CMakeFiles/task_1.dir/src/task_1.cpp.s
+.PHONY : src/task_1.cpp.s
+
+src/task_2.obj: src/task_2.cpp.obj
+.PHONY : src/task_2.obj
+
+# target to build an object file
+src/task_2.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/task_2.cpp.obj
+.PHONY : src/task_2.cpp.obj
+
+src/task_2.i: src/task_2.cpp.i
+.PHONY : src/task_2.i
+
+# target to preprocess a source file
+src/task_2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/task_2.cpp.i
+.PHONY : src/task_2.cpp.i
+
+src/task_2.s: src/task_2.cpp.s
+.PHONY : src/task_2.s
+
+# target to generate assembly for a file
+src/task_2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_2.dir\build.make CMakeFiles/task_2.dir/src/task_2.cpp.s
+.PHONY : src/task_2.cpp.s
+
+src/task_3.obj: src/task_3.cpp.obj
+.PHONY : src/task_3.obj
+
+# target to build an object file
+src/task_3.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/task_3.cpp.obj
+.PHONY : src/task_3.cpp.obj
+
+src/task_3.i: src/task_3.cpp.i
+.PHONY : src/task_3.i
+
+# target to preprocess a source file
+src/task_3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/task_3.cpp.i
+.PHONY : src/task_3.cpp.i
+
+src/task_3.s: src/task_3.cpp.s
+.PHONY : src/task_3.s
+
+# target to generate assembly for a file
+src/task_3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_3.dir\build.make CMakeFiles/task_3.dir/src/task_3.cpp.s
+.PHONY : src/task_3.cpp.s
+
+src/task_4.obj: src/task_4.c.obj
+.PHONY : src/task_4.obj
+
+# target to build an object file
+src/task_4.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/task_4.c.obj
+.PHONY : src/task_4.c.obj
+
+src/task_4.i: src/task_4.c.i
+.PHONY : src/task_4.i
+
+# target to preprocess a source file
+src/task_4.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/task_4.c.i
+.PHONY : src/task_4.c.i
+
+src/task_4.s: src/task_4.c.s
+.PHONY : src/task_4.s
+
+# target to generate assembly for a file
+src/task_4.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\task_4.dir\build.make CMakeFiles/task_4.dir/src/task_4.c.s
+.PHONY : src/task_4.c.s
+
+tests/test_task1.obj: tests/test_task1.cpp.obj
+.PHONY : tests/test_task1.obj
+
+# target to build an object file
+tests/test_task1.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/tests/test_task1.cpp.obj
+.PHONY : tests/test_task1.cpp.obj
+
+tests/test_task1.i: tests/test_task1.cpp.i
+.PHONY : tests/test_task1.i
+
+# target to preprocess a source file
+tests/test_task1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/tests/test_task1.cpp.i
+.PHONY : tests/test_task1.cpp.i
+
+tests/test_task1.s: tests/test_task1.cpp.s
+.PHONY : tests/test_task1.s
+
+# target to generate assembly for a file
+tests/test_task1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task1.dir\build.make CMakeFiles/test_task1.dir/tests/test_task1.cpp.s
+.PHONY : tests/test_task1.cpp.s
+
+tests/test_task2.obj: tests/test_task2.cpp.obj
+.PHONY : tests/test_task2.obj
+
+# target to build an object file
+tests/test_task2.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/tests/test_task2.cpp.obj
+.PHONY : tests/test_task2.cpp.obj
+
+tests/test_task2.i: tests/test_task2.cpp.i
+.PHONY : tests/test_task2.i
+
+# target to preprocess a source file
+tests/test_task2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/tests/test_task2.cpp.i
+.PHONY : tests/test_task2.cpp.i
+
+tests/test_task2.s: tests/test_task2.cpp.s
+.PHONY : tests/test_task2.s
+
+# target to generate assembly for a file
+tests/test_task2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task2.dir\build.make CMakeFiles/test_task2.dir/tests/test_task2.cpp.s
+.PHONY : tests/test_task2.cpp.s
+
+tests/test_task3.obj: tests/test_task3.cpp.obj
+.PHONY : tests/test_task3.obj
+
+# target to build an object file
+tests/test_task3.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/tests/test_task3.cpp.obj
+.PHONY : tests/test_task3.cpp.obj
+
+tests/test_task3.i: tests/test_task3.cpp.i
+.PHONY : tests/test_task3.i
+
+# target to preprocess a source file
+tests/test_task3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/tests/test_task3.cpp.i
+.PHONY : tests/test_task3.cpp.i
+
+tests/test_task3.s: tests/test_task3.cpp.s
+.PHONY : tests/test_task3.s
+
+# target to generate assembly for a file
+tests/test_task3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task3.dir\build.make CMakeFiles/test_task3.dir/tests/test_task3.cpp.s
+.PHONY : tests/test_task3.cpp.s
+
+tests/test_task4.obj: tests/test_task4.cpp.obj
+.PHONY : tests/test_task4.obj
+
+# target to build an object file
+tests/test_task4.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/tests/test_task4.cpp.obj
+.PHONY : tests/test_task4.cpp.obj
+
+tests/test_task4.i: tests/test_task4.cpp.i
+.PHONY : tests/test_task4.i
+
+# target to preprocess a source file
+tests/test_task4.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/tests/test_task4.cpp.i
+.PHONY : tests/test_task4.cpp.i
+
+tests/test_task4.s: tests/test_task4.cpp.s
+.PHONY : tests/test_task4.s
+
+# target to generate assembly for a file
+tests/test_task4.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_task4.dir\build.make CMakeFiles/test_task4.dir/tests/test_task4.cpp.s
+.PHONY : tests/test_task4.cpp.s
 
 # Help Target
 help:
@@ -350,18 +739,62 @@ help:
 	@echo ... gmock_main
 	@echo ... gtest
 	@echo ... gtest_main
-	@echo ... main_exe
-	@echo ... run_tests
-	@echo ... task_lib
-	@echo ... src/main.obj
-	@echo ... src/main.i
-	@echo ... src/main.s
-	@echo ... src/task.obj
-	@echo ... src/task.i
-	@echo ... src/task.s
-	@echo ... tests/test_task.obj
-	@echo ... tests/test_task.i
-	@echo ... tests/test_task.s
+	@echo ... task_1
+	@echo ... task_2
+	@echo ... task_3
+	@echo ... task_4
+	@echo ... test_task1
+	@echo ... test_task2
+	@echo ... test_task3
+	@echo ... test_task4
+	@echo ... src/func_1.obj
+	@echo ... src/func_1.i
+	@echo ... src/func_1.s
+	@echo ... src/func_2.obj
+	@echo ... src/func_2.i
+	@echo ... src/func_2.s
+	@echo ... src/func_3.obj
+	@echo ... src/func_3.i
+	@echo ... src/func_3.s
+	@echo ... src/func_4.obj
+	@echo ... src/func_4.i
+	@echo ... src/func_4.s
+	@echo ... src/main1.obj
+	@echo ... src/main1.i
+	@echo ... src/main1.s
+	@echo ... src/main2.obj
+	@echo ... src/main2.i
+	@echo ... src/main2.s
+	@echo ... src/main3.obj
+	@echo ... src/main3.i
+	@echo ... src/main3.s
+	@echo ... src/main4.obj
+	@echo ... src/main4.i
+	@echo ... src/main4.s
+	@echo ... src/task_1.obj
+	@echo ... src/task_1.i
+	@echo ... src/task_1.s
+	@echo ... src/task_2.obj
+	@echo ... src/task_2.i
+	@echo ... src/task_2.s
+	@echo ... src/task_3.obj
+	@echo ... src/task_3.i
+	@echo ... src/task_3.s
+	@echo ... src/task_4.obj
+	@echo ... src/task_4.i
+	@echo ... src/task_4.s
+	@echo ... tests/test_task1.obj
+	@echo ... tests/test_task1.i
+	@echo ... tests/test_task1.s
+	@echo ... tests/test_task2.obj
+	@echo ... tests/test_task2.i
+	@echo ... tests/test_task2.s
+	@echo ... tests/test_task3.obj
+	@echo ... tests/test_task3.i
+	@echo ... tests/test_task3.s
+	@echo ... tests/test_task4.obj
+	@echo ... tests/test_task4.i
+	@echo ... tests/test_task4.s
 .PHONY : help
 
 

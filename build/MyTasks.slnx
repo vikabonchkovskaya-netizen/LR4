@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="_deps/googletest-build/googlemock/gmock.vcxproj" Id="370e5b37-9d8a-396c-85f6-49b0d14c776c">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="_deps/googletest-build/googlemock/gmock_main.vcxproj" Id="aca39734-e433-3127-9f4e-f96cdef65a54">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="_deps/googletest-build/googletest/gtest.vcxproj" Id="9bb14a30-700a-347d-ba86-b2217c22f02d">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="_deps/googletest-build/googletest/gtest_main.vcxproj" Id="83e03855-5867-3f82-8b82-d99b1643d4c4">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+	</Project>
+	<Project Path="task_1.vcxproj" Id="cb1d5663-44c6-3dc9-aa21-c3fb8540f013">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="task_2.vcxproj" Id="d32e7a33-f559-3b19-b557-e263211fb5b3">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="task_3.vcxproj" Id="7d919eae-ecf6-36d3-b22c-6d9ae2c04043">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="task_4.vcxproj" Id="65773b15-89d1-3576-b894-902941ca8209">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="test_task1.vcxproj" Id="dcffbf79-dfc3-355e-b519-9373e07e3f5b">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest_main.vcxproj"/>
+	</Project>
+	<Project Path="test_task2.vcxproj" Id="db44bc3c-312f-33da-8870-43c1b478c076">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest_main.vcxproj"/>
+	</Project>
+	<Project Path="test_task3.vcxproj" Id="c8d113ff-449d-3c5c-9df3-afa28e96861a">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest_main.vcxproj"/>
+	</Project>
+	<Project Path="test_task4.vcxproj" Id="78b649e4-2eb8-3be1-ac5b-b4b1e4fe5337">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+		<BuildDependency Project="_deps/googletest-build/googletest/gtest_main.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Id="9dec872c-1cda-3b79-be9b-aeea483eb9c6">
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<BuildDependency Project="_deps/googletest-build/googlemock/gmock.vcxproj"/>
+			<BuildDependency Project="_deps/googletest-build/googlemock/gmock_main.vcxproj"/>
+			<BuildDependency Project="_deps/googletest-build/googletest/gtest.vcxproj"/>
+			<BuildDependency Project="_deps/googletest-build/googletest/gtest_main.vcxproj"/>
+			<BuildDependency Project="task_1.vcxproj"/>
+			<BuildDependency Project="task_2.vcxproj"/>
+			<BuildDependency Project="task_3.vcxproj"/>
+			<BuildDependency Project="task_4.vcxproj"/>
+			<BuildDependency Project="test_task1.vcxproj"/>
+			<BuildDependency Project="test_task2.vcxproj"/>
+			<BuildDependency Project="test_task3.vcxproj"/>
+			<BuildDependency Project="test_task4.vcxproj"/>
+		</Project>
+		<Project Path="INSTALL.vcxproj" Id="b300a5f7-bf9e-3255-8cc6-be526fb707b7">
+			<BuildDependency Project="ALL_BUILD.vcxproj"/>
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="RUN_TESTS.vcxproj" Id="04eea268-96db-31b2-9de7-d24e489b47c4">
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="ZERO_CHECK.vcxproj" Id="34f4a53b-37dd-3d77-b305-00b0667b6e15"/>
+	</Folder>
+</Solution>

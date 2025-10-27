@@ -1,0 +1,5 @@
+add_test([=[DiagonalTest.MainDiagonalSum]=]  C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task2.exe [==[--gtest_filter=DiagonalTest.MainDiagonalSum]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[DiagonalTest.MainDiagonalSum]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\Users\Vika\Documents\553501\OAiP\LR4\tests\test_task2.cpp:4]==] WORKING_DIRECTORY C:/Users/Vika/Documents/553501/OAiP/LR4/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[DiagonalTest.SecondaryDiagonalProduct]=]  C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task2.exe [==[--gtest_filter=DiagonalTest.SecondaryDiagonalProduct]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[DiagonalTest.SecondaryDiagonalProduct]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\Users\Vika\Documents\553501\OAiP\LR4\tests\test_task2.cpp:13]==] WORKING_DIRECTORY C:/Users/Vika/Documents/553501/OAiP/LR4/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_task2_TESTS DiagonalTest.MainDiagonalSum DiagonalTest.SecondaryDiagonalProduct)

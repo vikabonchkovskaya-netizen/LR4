@@ -1,44 +1,146 @@
 [
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\task_lib.dir\\src\\task.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\src\\task.cpp",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/src/task.cpp",
-  "output": "CMakeFiles/task_lib.dir/src/task.cpp.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_1.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_1.dir\\src\\main1.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\main1.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/main1.cpp",
+  "output": "CMakeFiles/task_1.dir/src/main1.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\main_exe.dir\\src\\main.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\src\\main.cpp",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/src/main.cpp",
-  "output": "CMakeFiles/main_exe.dir/src/main.cpp.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_1.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_1.dir\\src\\task_1.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\task_1.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/task_1.cpp",
+  "output": "CMakeFiles/task_1.dir/src/task_1.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/run_tests.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\tests\\test_task.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\tests\\test_task.cpp",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/tests/test_task.cpp",
-  "output": "CMakeFiles/run_tests.dir/tests/test_task.cpp.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_1.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_1.dir\\src\\func_1.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_1.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_1.cpp",
+  "output": "CMakeFiles/task_1.dir/src/func_1.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build/external/googletest/googlemock",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\external\\googletest\\googlemock\\src\\gmock-all.cc",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/external/googletest/googlemock/src/gmock-all.cc",
-  "output": "external/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_2.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_2.dir\\src\\main2.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\main2.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/main2.cpp",
+  "output": "CMakeFiles/task_2.dir/src/main2.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build/external/googletest/googlemock",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\external\\googletest\\googlemock\\src\\gmock_main.cc",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/external/googletest/googlemock/src/gmock_main.cc",
-  "output": "external/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_2.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_2.dir\\src\\task_2.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\task_2.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/task_2.cpp",
+  "output": "CMakeFiles/task_2.dir/src/task_2.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build/external/googletest/googletest",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\external\\googletest\\googletest\\src\\gtest-all.cc",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/external/googletest/googletest/src/gtest-all.cc",
-  "output": "external/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_2.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_2.dir\\src\\func_2.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_2.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_2.cpp",
+  "output": "CMakeFiles/task_2.dir/src/func_2.cpp.obj"
 },
 {
-  "directory": "C:/Users/Vika/Documents/553501/ОАиП/LR4/build/external/googletest/googletest",
-  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\ОАиП\\LR4\\external\\googletest\\googletest\\src\\gtest_main.cc",
-  "file": "C:/Users/Vika/Documents/553501/ОАиП/LR4/external/googletest/googletest/src/gtest_main.cc",
-  "output": "external/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_3.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_3.dir\\src\\main3.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\main3.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/main3.cpp",
+  "output": "CMakeFiles/task_3.dir/src/main3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_3.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_3.dir\\src\\task_3.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\task_3.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/task_3.cpp",
+  "output": "CMakeFiles/task_3.dir/src/task_3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/task_3.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\task_3.dir\\src\\func_3.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_3.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_3.cpp",
+  "output": "CMakeFiles/task_3.dir/src/func_3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\gcc.exe  @CMakeFiles/task_4.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\task_4.dir\\src\\main4.c.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\main4.c",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/main4.c",
+  "output": "CMakeFiles/task_4.dir/src/main4.c.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\gcc.exe  @CMakeFiles/task_4.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\task_4.dir\\src\\task_4.c.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\task_4.c",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/task_4.c",
+  "output": "CMakeFiles/task_4.dir/src/task_4.c.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\gcc.exe  @CMakeFiles/task_4.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\task_4.dir\\src\\func_4.c.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_4.c",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_4.c",
+  "output": "CMakeFiles/task_4.dir/src/func_4.c.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task1.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task1.dir\\tests\\test_task1.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task1.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/tests/test_task1.cpp",
+  "output": "CMakeFiles/test_task1.dir/tests/test_task1.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task1.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task1.dir\\src\\func_1.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_1.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_1.cpp",
+  "output": "CMakeFiles/test_task1.dir/src/func_1.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task2.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task2.dir\\tests\\test_task2.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task2.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/tests/test_task2.cpp",
+  "output": "CMakeFiles/test_task2.dir/tests/test_task2.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task2.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task2.dir\\src\\func_2.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_2.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_2.cpp",
+  "output": "CMakeFiles/test_task2.dir/src/func_2.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task3.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task3.dir\\tests\\test_task3.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task3.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/tests/test_task3.cpp",
+  "output": "CMakeFiles/test_task3.dir/tests/test_task3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task3.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task3.dir\\src\\func_3.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_3.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_3.cpp",
+  "output": "CMakeFiles/test_task3.dir/src/func_3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/test_task4.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_task4.dir\\tests\\test_task4.cpp.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task4.cpp",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/tests/test_task4.cpp",
+  "output": "CMakeFiles/test_task4.dir/tests/test_task4.cpp.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\gcc.exe  @CMakeFiles/test_task4.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_task4.dir\\src\\func_4.c.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\src\\func_4.c",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/src/func_4.c",
+  "output": "CMakeFiles/test_task4.dir/src/func_4.c.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-build/googlemock",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-build/googlemock",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-build/googletest",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-build/googletest",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/Vika/Documents/553501/OAiP/LR4/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
 }
 ]

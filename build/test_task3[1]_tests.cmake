@@ -1,0 +1,5 @@
+add_test([=[RotateTest.2x2Matrix]=]  C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task3.exe [==[--gtest_filter=RotateTest.2x2Matrix]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[RotateTest.2x2Matrix]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\Users\Vika\Documents\553501\OAiP\LR4\tests\test_task3.cpp:4]==] WORKING_DIRECTORY C:/Users/Vika/Documents/553501/OAiP/LR4/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[RotateTest.3x3Matrix]=]  C:/Users/Vika/Documents/553501/OAiP/LR4/build/test_task3.exe [==[--gtest_filter=RotateTest.3x3Matrix]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[RotateTest.3x3Matrix]=]  PROPERTIES DEF_SOURCE_LINE [==[C:\Users\Vika\Documents\553501\OAiP\LR4\tests\test_task3.cpp:23]==] WORKING_DIRECTORY C:/Users/Vika/Documents/553501/OAiP/LR4/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_task3_TESTS RotateTest.2x2Matrix RotateTest.3x3Matrix)

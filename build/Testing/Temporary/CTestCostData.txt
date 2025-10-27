@@ -1,0 +1,14 @@
+FindUniqueElementsTest.NoDuplicates 7 0.0037257
+FindUniqueElementsTest.SomeDuplicates 7 0.00354007
+FindUniqueElementsTest.AllDuplicates 7 0.00367203
+FindUniqueElementsTest.EmptyArray 7 0.0034907
+FindUniqueElementsTest.SingleElement 7 0.00356887
+DiagonalTest.MainDiagonalSum 8 0.00507246
+DiagonalTest.SecondaryDiagonalProduct 7 0.00373339
+RotateTest.2x2Matrix 7 0.0038844
+RotateTest.3x3Matrix 7 0.00339267
+CubeDiagonalTest.OneElement 7 0.00353135
+CubeDiagonalTest.TwoByTwoEqual 7 0.00401516
+CubeDiagonalTest.FourthDiagonalMax 1 0.0140254
+CubeDiagonalTest.SecondDiagonalMax 7 0.00371306
+---

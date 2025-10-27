@@ -1,0 +1,32 @@
+{
+  "tests": 4,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "CubeDiagonalTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "OneElement",
+          "file": "C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task4.cpp",
+          "line": 7
+        },
+        {
+          "name": "TwoByTwoEqual",
+          "file": "C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task4.cpp",
+          "line": 13
+        },
+        {
+          "name": "FourthDiagonalMax",
+          "file": "C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task4.cpp",
+          "line": 19
+        },
+        {
+          "name": "SecondDiagonalMax",
+          "file": "C:\\Users\\Vika\\Documents\\553501\\OAiP\\LR4\\tests\\test_task4.cpp",
+          "line": 25
+        }
+      ]
+    }
+  ]
+}
